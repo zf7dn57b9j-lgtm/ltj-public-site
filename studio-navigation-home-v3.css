@@ -1,0 +1,4 @@
+@media screen and (min-width:960px){
+  .studio-home > .hero{grid-column:1 / -1;grid-row:3}
+  .studio-home > .studio-quick{grid-row:4 / span 2;position:static;max-height:none}
+}
