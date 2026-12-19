@@ -1,0 +1,11 @@
+/* Journey promotion: uses existing studio palette and typography. */
+.journey-counts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:1rem 0;color:inherit;text-align:center}
+.journey-counts div{border:1px solid #8c784e;border-radius:.65rem;padding:.65rem .3rem;background:#10294d;min-width:0}
+.journey-counts strong{display:block;color:#ffda78;font-size:clamp(1.6rem,3vw,2.2rem);line-height:1.2}
+.journey-counts span{display:block;font-size:.9rem;line-height:1.35}
+.journey-counts.totals{grid-template-columns:repeat(2,minmax(0,1fr));max-width:36rem;margin:1rem auto}
+.journey-value{color:#ffda78;font-weight:700}
+.journey-benefits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem 1.5rem;margin:1rem 0}
+.journey-benefits p{margin:0}.journey-benefits strong{display:block;color:#ffda78}
+.journey-examples{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.8rem 0}
+.journey-examples a{color:#ffda78;text-underline-offset:.18em}
